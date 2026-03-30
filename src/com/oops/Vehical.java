@@ -17,7 +17,14 @@ public class Vehical {
   }
 
   double calculateRent(int days){
-      return rentPerDay *days;
+      double total= rentPerDay *days;
+
+      if(total>5000){
+          total = total*0.9; //10% discount
+
+      }
+      return total;
   }
+
 
 }
